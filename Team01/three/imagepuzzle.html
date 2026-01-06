@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sliding Puzzle Game</title>
+    
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="imagepuzzle.css" />
+  </head>
+
+
+  <body>
+
+    <style>
+      body {
+        background: linear-gradient(to right, #2c3e50, #3498db, #1abc9c);
+        /* Replace these color codes with your desired gradient colors */
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+      }
+
+    </style>
+
+    <div class="cover-screen">
+      <p id="result"></p>
+      <button id="start-button">Solve Puzzle to Proceed</button>
+    </div>
+    <div id="moves"></div>
+    <div class="slider-game">
+      <div class="container"></div>
+      <div class="original-image">
+        <img src="original_image.png" alt="" />
+      </div>
+    </div>
+    <!-- Script -->
+    <script src="imagepuzzle.js"></script>
+  </body>
+</html>

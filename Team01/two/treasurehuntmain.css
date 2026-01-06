@@ -1,0 +1,385 @@
+
+@import url('https://fonts.googleapis.com/css?family=Eczar:400,700|Gentium+Basic');
+
+
+html {
+    height: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Eczar', sans-serif;
+    font-weight: 400;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Eczar", sans-serif;
+    text-align: center;
+}
+
+h2 {
+    font-family: "Eczar", sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    padding: 0;
+    margin: 56px 0 24px -1.883px;
+    text-align: center;
+    line-height: 34.5px;
+    letter-spacing: -0.45px;
+}
+
+p {
+    font-family: 'Gentium Basic', serif;
+    margin-top: 21px;
+    font-size: 21px;
+    letter-spacing: -0.03px;
+    line-height: 1.58;
+}
+
+
+a:hover {
+    font-weight: bold;
+}
+
+
+.section {
+    margin: 0 auto;
+    max-width: 650px;
+    padding: 0 24px;
+}
+
+.section__text::first-letter {
+    font-size: 32px;
+}
+
+
+.group {
+    overflow: hidden;
+}
+
+.pull {
+    float: left;
+}
+
+.push {
+    float: right;
+}
+
+.container {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100vh;
+}
+
+.rufbook {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100vh;
+}
+
+.rufbook_image {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    clip: rect(0, auto, auto, 0);
+
+    /* Change Path to the image */
+
+    background-image: url(background1.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.rufbook_image--overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    background: linear-gradient(to bottom, rgba(121, 85, 72, 0) 0%, rgba(121, 85, 72, 0.17) 21%, rgba(121, 85, 72, 0.5) 80%);
+}
+
+.rufbook_child {
+    position: fixed;
+    background-repeat: no-repeat;
+    backface-visibility: hidden;
+    opacity: .8;
+}
+
+
+.rufbook_title1 {
+    position: absolute;
+    bottom: 50vh;
+    left: 0vw;
+    right: 24vw;
+    z-index: 1;
+    opacity: 0;
+    font-size: calc(10px * 10);
+    line-height: calc(6px * 12);
+    color: white;
+    font-family: 'Eczar', sans-serif;
+    font-weight: 200;
+    text-align: center;
+}
+
+.rufbook_title2 {
+    position: absolute;
+    bottom: 40vh;
+    left: 0vw;
+    right: 24vw;
+    z-index: 1;
+    opacity: 0;
+    font-size: calc(10px * 10);
+    line-height: calc(6px * 12);
+    color: white;
+    font-family: 'Eczar', sans-serif;
+    font-weight: 200;
+    text-align: center;
+}
+
+.rufbook_title3 {
+    position: absolute;
+    bottom: 30vh;
+    left: 0vw;
+    right: 24vw;
+    z-index: 1;
+    opacity: 0;
+    font-size: calc(10px * 10);
+    line-height: calc(6px * 12);
+    color: white;
+    font-family: 'Eczar', sans-serif;
+    font-weight: 200;
+    text-align: center;
+}
+
+
+@media screen and (min-width: 768px) {
+    .rufbook_title {
+        bottom: 15vh;
+        font-size: calc(6px * 16);
+        line-height: calc(6px * 18);
+    }
+}
+
+.rufbook_subtitle {
+    position: absolute;
+    bottom: 15vh;
+    left: 24vw;
+    right: 24vw;
+    color: white;
+    font-family: 'Gentium Basic', serif;
+    font-size: 24px;
+    line-height: 32px;
+    text-align: center;
+}
+
+/* Add these styles to your existing CSS file */
+
+.code-input {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#uniqueCode {
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #0b8bc6; /* Match this color with your design */
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+#uniqueCode::placeholder {
+    color: #999; /* Placeholder text color */
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #0b8bc6; /* Match this color with your design */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #086090; /* Change color on hover */
+}
+
+/* Animations */
+
+.animation--floating {
+    animation-name: floating;
+    animation-duration: 200000ms;
+    animation-iteration-count: infinite;
+}
+
+.animation--title-in {
+    animation: title-in 800ms forwards ease-in-out 750ms;
+}
+
+.animation--from-top {
+    animation: from-top 350ms forwards cubic-bezier(0.65, 0.05, 0.36, 1);
+}
+
+.animation--from-bottom {
+    animation: from-bottom 350ms forwards cubic-bezier(0.65, 0.05, 0.36, 1);
+}
+
+/* Keyframes for specific animations */
+
+@keyframes floating {
+    0% {
+        transform: translateY(0%);
+    }
+    50% {
+        transform: translateY(50%);
+    }
+    100% {
+        transform: translateY(0%);
+    }
+}
+
+@keyframes title-in {
+    0% {
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(-25%);
+    }
+    100% {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+}
+
+@keyframes from-top {
+    0% {
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(-30%);
+    }
+    100% {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+}
+
+@keyframes from-bottom {
+    0% {
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(15%);
+    }
+    100% {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+}
+
+  .rufcode {
+    position: relative;
+    background: #0b8bc6;
+    color: white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .rufcode h1 {
+    position: relative;
+    z-index: 1;
+    font-size: 4.5rem;
+    font-weight: 499;
+    margin: 0 0 10px;
+    line-height: 1;
+    color: rgba(255, 255, 255, 0.9);
+  }
+  
+  .rufcode h2 {
+    position: relative;
+    z-index: 1;
+    font-size: 3.5rem;
+    font-weight: 400;
+    margin: 0 0 10px;
+    line-height: 1.3;
+    color: rgba(103, 219, 213, 0.9);
+  }
+
+  .rufcode h3 {
+    position: relative;
+    z-index: 1;
+    font-size: 2.0rem;
+    font-style: italic;
+    font-weight: 10;
+    margin: 0 0 10px;
+    line-height: 2;
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  
+  .rufcode p {
+    position: relative;
+    z-index: 1;
+    font-size: 1.1rem;
+    color: #ffffff80;
+    line-height: 1.4;
+  }
+  
+  
+  .waves {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 200px;
+    background-color: var(--color);
+    box-shadow: inset 0 0 50px rgba(194, 3, 3, 0.5);
+    transition: 500ms;
+  }
+  
+  .waves::before,
+  .waves::after {
+    content: '';
+    position: absolute;
+    width: 300vw;
+    height: 300vw;
+    top: -65vw;
+    left: 50%;
+    transform: translate(-50%, -75%);
+  }
+  
+  .waves::before {
+    border-radius: 44%;
+    background: rgb(100, 65, 188);
+    animation: waves 8s linear infinite;
+  }
+  
+  .waves::after {
+    border-radius: 44%;
+    background: rgba(134, 76, 192, 0.5);
+    animation: waves 15s linear infinite;
+  }
+  
+  @keyframes waves {
+    0% {
+      transform: translate(-50%, -75%) rotate(0deg);
+    }
+    
+    100% {
+      transform: translate(-50%, -75%) rotate(360deg);
+    }
+  }

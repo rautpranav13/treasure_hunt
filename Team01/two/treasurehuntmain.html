@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital TREASURE HUNT</title>
+    <link rel="stylesheet" href="treasurehuntmain.css">
+
+</head>
+
+<body>
+
+    
+
+    <div class="container">
+        <div class="rufbook">
+            <div class="rufbook_image">
+                <div class="rufbook_image--overlay"></div>
+                <div class="rufbook_child rufbook_child--primary animation--floating"></div>
+                <div class="rufbook_child rufbook_child--secondary animation--floating"></div>
+                <p class="rufbook_title1 animation--title-in">DIGITAL</p>
+                <p class="rufbook_title2 animation--title-in">TREASURE</p>
+                <p class="rufbook_title3 animation--title-in">HUNT</p>
+                <p class="rufbook_subtitle animation--title-in">by Pranav Raut</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="rufcode">
+        <div class="content">
+             <h1> 
+                <div id="output"> Treasure Hunt </div>
+            </h1>
+            <h2> 
+                <div id="output2"> Round 3 </div>
+            </h2>
+            <h3>
+                <div id="output3"><p>ENTER THE UNIQUE CODE BELOW:</p></div>
+
+                    <input type="text" id="uniqueCode" placeholder="Enter Unique Code">
+                    <button onclick="submitCode()">Submit</button>
+            </h3>
+             
+        </div>
+
+        <div class="waves"></div>
+    </section>
+
+    <script>
+        function submitCode() {
+            // Get the entered code from the input field
+            var enteredCode = document.getElementById("uniqueCode").value;
+    
+            // Get the element where you want to display the output
+            var outputElement = document.getElementById("output");
+            var outputElement2 = document.getElementById("output2");
+            var outputElement3 = document.getElementById("output3");
+    
+            // Check if the entered code matches the expected value
+            if (enteredCode === "sIpNa03coET") {
+                // If matched, next hint
+                outputElement.textContent = "! Close to win !";
+                outputElement2.textContent = "Your Next Hint is: ";
+                
+                window.location.href = 'audiohint.html';
+
+            } else {
+                // If not matched, display "WRONG INPUT"
+                outputElement.textContent = "! Dont lose hope !";
+                outputElement2.textContent = "Wrong Inputs";
+                outputElement3.textContent = "Re-enter the correct code:";
+            }
+        }
+    </script>
+
+</body>

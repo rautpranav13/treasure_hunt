@@ -1,0 +1,110 @@
+@import url(https://fonts.googleapis.com/css?family=Lato:400,300,700,900,100|Oswald:400,300,700|Roboto+Condensed:400,300,700|PT+Sans+Narrow:400,700|Noto+Sans:400,700|Poiret+One|Libre+Baskerville:400,700,400italic);
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    font-family: 'Libre Baskerville';
+}
+
+.rufbook {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    
+    &:before,
+    &:after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+    }
+    
+    &:before {
+        background: url('background1.jpg');
+        background-size: cover;
+        background-position: center bottom;
+        background-repeat: no-repeat;
+        filter: sepia(0.25) grayscale(0.1);
+    }
+    
+    &:after {
+        background: linear-gradient(to right, #D24335 55%, #6E4CD2);
+        opacity: .5;
+    }
+}
+
+.rufbook--content {
+    font-size: 4rem;
+    line-height: 1em;
+    color: #fff;
+    opacity: 1;
+    display: block;
+    position: absolute;
+    z-index: 1;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.rufbook--content2 {
+    font-size: 2.5rem;
+    line-height: 1em;
+    color: #fff;
+    opacity: 1;
+    display: block;
+    position: absolute;
+    z-index: 1;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.rufbook--content3 {
+    font-size: 4rem;
+    line-height: 1em;
+    color: #fff;
+    opacity: 1;
+    display: block;
+    position: absolute;
+    z-index: 1;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.rufbook--content4 {
+    font-size: 2rem;
+    line-height: 1em;
+    color: #fff;
+    opacity: 1;
+    display: block;
+    position: absolute;
+    z-index: 1;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.rufbook--text {
+    font-family: 'Lato';
+    font-weight: 600;
+    background: rgba(#000, .85);
+    padding: .08em 1rem;
+    box-decoration-break: slice;
+}
+
+.content {
+    max-width: 800px;
+    width: 100%;
+    margin: 2rem auto;
+    display: block;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1em;
+    margin-bottom: 1rem;
+}

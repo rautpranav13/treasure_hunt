@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital TREASURE HUNT</title>
+    <link rel="stylesheet" href="audiohint.css">
+
+    <style>
+        .rufbook--hint{
+            display: inline-block;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="d-flex flex-column justify-content-center w-100 h-100">
+
+        <div class="d-flex flex-column justify-content-center align-items-center">
+            <h1 class="fw-light text-white m-0">Listen to the audio<br> And move to the PC having image of the speaker.</h1>
+
+            <!-- Add audio player and controls -->
+            <audio id="audioPlayer" controls>
+                <source src="google.mp3" type="audio/mp3" id="audioSource">
+            </audio>   
+
+            <h1>       </h1>
+        </div>
+
+        <div class="rufbook--hint">
+            <h1 class="fw-light text-white m-0">Your next CODE is: <br> treASurE7dIgiTal </h1>
+        </div>
+    </div>
+
+    <script>
+        // Get the audio player and source elements
+        const audioPlayer = document.getElementById('audioPlayer');
+        const audioSource = document.getElementById('audioSource');
+
+        // Set the path to your local audio file
+        const audioFilePath = 'google.mp3';
+        audioSource.src = audioFilePath;
+
+        // Function to play or pause the audio
+        function playPause() {
+            if (audioPlayer.paused) {
+                audioPlayer.play();
+            } else {
+                audioPlayer.pause();
+            }
+        }
+    </script>
+
+</body>
+
+</html>
